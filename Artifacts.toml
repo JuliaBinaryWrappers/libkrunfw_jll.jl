@@ -1,0 +1,44 @@
+[[libkrunfw]]
+arch = "aarch64"
+git-tree-sha1 = "bd942a5b00916f87566e75f80019e06cd58d1c7f"
+os = "macos"
+
+    [[libkrunfw.download]]
+    sha256 = "5037ab3bca4474de53269745928a4eed8bf94b541bb108d340f75d1ee5039910"
+    url = "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-apple-darwin.tar.gz"
+[[libkrunfw]]
+arch = "aarch64"
+git-tree-sha1 = "b78e96313c766fac361a91e346f718e8ab6e456f"
+libc = "glibc"
+os = "linux"
+
+    [[libkrunfw.download]]
+    sha256 = "2c46083957c11d95c027f2dbeb5441489c59e6cd468c5433e804383cc8d1ef47"
+    url = "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-linux-gnu.tar.gz"
+[[libkrunfw]]
+arch = "aarch64"
+git-tree-sha1 = "b78e96313c766fac361a91e346f718e8ab6e456f"
+libc = "musl"
+os = "linux"
+
+    [[libkrunfw.download]]
+    sha256 = "2c46083957c11d95c027f2dbeb5441489c59e6cd468c5433e804383cc8d1ef47"
+    url = "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.aarch64-linux-musl.tar.gz"
+[[libkrunfw]]
+arch = "x86_64"
+git-tree-sha1 = "f733cc1ce215a0505f1e12250d2fd8bc0f096934"
+libc = "glibc"
+os = "linux"
+
+    [[libkrunfw.download]]
+    sha256 = "00bb194195fd13c9167cf0b3c2d5c7f3e984c2593c04404ea536328b420c3861"
+    url = "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.x86_64-linux-gnu.tar.gz"
+[[libkrunfw]]
+arch = "x86_64"
+git-tree-sha1 = "f733cc1ce215a0505f1e12250d2fd8bc0f096934"
+libc = "musl"
+os = "linux"
+
+    [[libkrunfw.download]]
+    sha256 = "00bb194195fd13c9167cf0b3c2d5c7f3e984c2593c04404ea536328b420c3861"
+    url = "https://github.com/JuliaBinaryWrappers/libkrunfw_jll.jl/releases/download/libkrunfw-v5.6.4+0/libkrunfw.v5.6.4.x86_64-linux-musl.tar.gz"
